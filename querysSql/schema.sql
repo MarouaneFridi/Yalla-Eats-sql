@@ -11,7 +11,7 @@ CREATE TABLE restaurants (
     id SERIAL PRIMARY KEY,
     nom VARCHAR(20) NOT NULL UNIQUE,
     pseudo_gerant VARCHAR(20) NOT NULL,
-    type_cuisine type_cuisine,
+    cuisines type_cuisine,
     ouvert BOOLEAN DEFAULT TRUE,
     date_inscription DATE DEFAULT CURRENT_DATE
 );

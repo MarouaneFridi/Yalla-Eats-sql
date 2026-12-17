@@ -1,13 +1,14 @@
 
 -- #Insérer au moins 5 restaurants : un fermé, un sans plat et au moins 3 types de cuisine.
 
-INSERT INTO restaurants(nom, type_cuisine, pseudo_gerant, ouvert) 
+INSERT INTO restaurants(nom, cuisines, pseudo_gerant, ouvert) 
 VALUES 
        ('Barista', 'MAROCAINE', 'Barista_gerant', true),
        ('Cora', 'ITALIENNE', 'Cora_gerant', true),
        ('Mogala', 'STREETFOOD', 'Mogala_gerant', false),
        ('Termina', 'HEALTY', 'Termina_gerant', true),
        ('Candys', 'DESSERT', 'Candys_gerant', true);
+       ('Sundys', 'DESSERT', 'Sundys_gerant', true);
 
 -- # Insérer au moins 20 plats : 5 catégories minimum, prix variés et dates réparties sur plusieurs mois.
 
