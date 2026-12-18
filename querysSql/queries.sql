@@ -87,7 +87,7 @@ ORDER BY prix ASC LIMIT 3;
 -- #Trier par catégorie, puis par nom.
 
 SELECT * FROM plats
-ORDER BY categorie, nom ASC;
+ORDER BY categorie :: text, nom ASC;
 
 -- #Afficher les 10 derniers plats ajoutés.
 
@@ -159,8 +159,4 @@ FROM plats
 GROUP BY categorie, restaurant_id
 HAVING COUNT(*) >= 5
 ORDER BY restaurant_id;
-
-
-
-
 
